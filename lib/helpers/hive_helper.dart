@@ -26,7 +26,9 @@ class HiveHelper {
 
   Future<List<PembacaanSensor>> readAll() async {
     final rows = box.values.toList();
-    rows.sort((a, b) => DateTime.parse(b.waktu).compareTo(DateTime.parse(a.waktu)));
+    rows.sort(
+      (a, b) => DateTime.parse(b.waktu).compareTo(DateTime.parse(a.waktu)),
+    );
     return rows;
   }
 
